@@ -1,0 +1,278 @@
+Formats for various items and actors for Salvage Union Asset Importer.
+Here are some general notes going forward:
+ActionType can only be of these seven values: Passive, Free Action, Reaction, Turn Action, Short Action, Long Action, Downtime Action.
+Range can only be of these four values: Close, Medium, Long, Far.
+Rollable tables are optional for all items, but when they are included a rollable table object is created alongside the original item so they can be connected. The rollable table's table description will always share the description and name of the original item, the formula will always use a d20, and 'draw with replacement?' as well as 'display roll formula in chat?' will always be true. Descriptions can include new lines, and rollable tables will always be annotated by the first words of a new line being exactly 'Rollable Table'.
+AbilityLevel can only be of these three values: Core, Advanced, Legendary.
+AbilityLevel can only be of these eight values: TECH 1, TECH 2, TECH 3, TECH 4, TECH 5, TECH 6, BIOTECH, NANITE
+
+Equipment:
+Name
+TechLevel TECH 1
+CostToActivate 0
+ActionType Passive
+Range Close
+Damage 0
+Uses 0 0
+Inventory 1
+Traits trait, trait
+Here is the description.
+Rollable Table
+20 Here is the first value.
+11-19 Here is another value.
+6-10 Here is another value.
+2-5 Here is another value.
+1 Here is the last value.
+
+Ability:
+Name
+AbilityLevel Core
+CostToActivate 0
+ActionType Passive
+Range Close
+Uses 0 0
+Inventory 0
+Traits trait, trait
+Here is the description.
+Rollable Table
+20 Here is the first value.
+11-19 Here is another value.
+6-10 Here is another value.
+2-5 Here is another value.
+1 Here is the last value.
+
+Special Ability:
+Name
+ActionType Passive
+Range Close
+Damage 0
+Uses 0 0
+Traits trait, trait
+Here is the description.
+Rollable Table
+20 Here is the first value.
+11-19 Here is another value.
+6-10 Here is another value.
+2-5 Here is another value.
+1 Here is the last value.
+
+Chassis:
+Name
+StructurePts 10
+EnergyPts 10
+HeatCap 10
+SystemSlots 10
+ModuleSlots 3
+CargoCap 6
+TechLevel TECH 1
+SalvageValue 10
+This is where the chassis abilities are described.
+Rollable Table
+20 Here is the first value.
+11-19 Here is another value.
+6-10 Here is another value.
+2-5 Here is another value.
+1 Here is the last value.
+
+System:
+Name
+TechLevel TECH 1
+EnergyPointCost 0
+SlotSize 1
+SalvageValue 1
+CargoCap 0
+ActionType Passive
+Range Close
+Damage 0 SP
+Uses 0 0
+Traits trait, trait
+This is where the description is.
+Rollable Table
+20 Here is the first value.
+11-19 Here is another value.
+6-10 Here is another value.
+2-5 Here is another value.
+1 Here is the last value.
+
+Module:
+Name
+TechLevel TECH 1
+EnergyPointCost 0
+SlotSize 1
+SalvageValue 1
+CargoCap 0
+ActionType Passive
+Range Close
+Damage 0 SP
+Uses 0 0
+Traits trait, trait
+This is where the description is.
+Rollable Table
+20 Here is the first value.
+11-19 Here is another value.
+6-10 Here is another value.
+2-5 Here is another value.
+1 Here is the last value.
+
+Salvage:
+Name
+TechLevel TECH 1
+SalvageValue 1
+Description
+
+Mech:
+Name
+Description
+Chassis[
+StructurePts 10
+EnergyPts 10
+HeatCap 10
+SystemSlots 10
+ModuleSlots 3
+CargoCap 6
+TechLevel TECH 1
+SalvageValue 10
+This is where the chassis abilities are described.
+Rollable Table
+20 Here is the first value.
+11-19 Here is another value.
+6-10 Here is another value.
+2-5 Here is another value.
+1 Here is the last value.
+]
+Systems
+System1
+System2[
+Name
+TechLevel TECH 1
+EnergyPointCost 0
+SlotSize 1
+SalvageValue 1
+CargoCap 0
+ActionType Passive
+Range Close
+Damage 0 SP
+Uses 0 0
+Traits trait, trait
+This is where the description is.
+Rollable Table
+20 Here is the first value.
+11-19 Here is another value.
+6-10 Here is another value.
+2-5 Here is another value.
+1 Here is the last value.
+]
+System3
+System4
+Modules
+Module1
+Module2[
+Name
+TechLevel TECH 1
+EnergyPointCost 0
+SlotSize 1
+SalvageValue 1
+CargoCap 0
+ActionType Passive
+Range Close
+Damage 0 SP
+Uses 0 0
+Traits trait, trait
+This is where the description is.
+Rollable Table
+20 Here is the first value.
+11-19 Here is another value.
+6-10 Here is another value.
+2-5 Here is another value.
+1 Here is the last value.
+]
+Module3
+
+Note for mechs(not part of template): The Chassis, System, and Modules that use [] are examples of custom items that do not currently exist either in Compendium or otherwise.
+
+NPC:
+Name
+HealthType Health
+HealthAmount 10
+Traits trait, trait
+Here is the description, it can be long and include new lines and such.
+Equipment
+Equipment1
+Equipment2[
+Name
+TechLevel TECH 1
+CostToActivate 0
+ActionType Passive
+Range Close
+Damage 0
+Uses 0 0
+Inventory 1
+Traits trait, trait
+Here is the description.
+Rollable Table
+20 Here is the first value.
+11-19 Here is another value.
+6-10 Here is another value.
+2-5 Here is another value.
+1 Here is the last value.
+]
+
+Note for NPCs: HealthType can be either Health or Structure Pts. Equipment in [] are custom equipment. Equipment is also optional.
+
+Bio-Titan:
+Name
+StructurePts 10
+Here is the description, it can include new lines and such.
+Abilities
+SpecialAbility1[
+Name
+ActionType Passive
+Range Close
+Damage 0
+Uses 0 0
+Traits trait, trait
+Here is the description.
+Rollable Table
+20 Here is the first value.
+11-19 Here is another value.
+6-10 Here is another value.
+2-5 Here is another value.
+1 Here is the last value.
+]
+SpecialAbility2
+SpecialAbility3
+
+Note for Bio-Titans: Special Abilities in [] are custom Special Abilities.
+
+Vehicle: 
+Name
+StructurePts 10
+TechLevel TECH 1
+SalvageValue 1
+Traits trait, trait
+Here is the description, it can include new lines and such.
+Systems
+System1[
+Name
+TechLevel TECH 1
+EnergyPointCost 0
+SlotSize 1
+SalvageValue 1
+CargoCap 0
+ActionType Passive
+Range Close
+Damage 0 SP
+Uses 0 0
+Traits trait, trait
+This is where the description is.
+Rollable Table
+20 Here is the first value.
+11-19 Here is another value.
+6-10 Here is another value.
+2-5 Here is another value.
+1 Here is the last value.
+]
+Modules
+Module1
+
+Notes for Vehicles: The Systems and Modules that use [] are examples of custom items. Systems and Modules are optional.

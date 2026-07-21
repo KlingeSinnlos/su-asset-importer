@@ -1,0 +1,10 @@
+{
+  "name": "salvage-union-importer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Foundry VTT module: import Salvage Union actors and items from formatted text.",
+  "scripts": {
+    "test": "node test/parse.smoke.mjs"
+  }
+}

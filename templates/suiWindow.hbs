@@ -1,0 +1,33 @@
+<form class="sui-form" autocomplete="off">
+  <div class="sui-controls">
+    <label class="sui-label" for="sui-type">Import as</label>
+    <select id="sui-type" class="sui-type">
+      <optgroup label="Actors">
+        {{#each actorOptions}}
+        <option value="{{this.value}}" {{#if this.selected}}selected{{/if}}>{{this.label}}</option>
+        {{/each}}
+      </optgroup>
+      <optgroup label="Items">
+        {{#each itemOptions}}
+        <option value="{{this.value}}" {{#if this.selected}}selected{{/if}}>{{this.label}}</option>
+        {{/each}}
+      </optgroup>
+    </select>
+  </div>
+
+  <label class="sui-label" for="sui-text">Paste stat block</label>
+  <textarea id="sui-text" class="sui-text" placeholder="Paste your formatted Salvage Union text here...">{{text}}</textarea>
+
+  <div class="sui-buttons">
+    <button type="button" class="sui-parse"><i class="fas fa-magnifying-glass"></i> Parse / Preview</button>
+    <button type="button" class="sui-import"><i class="fas fa-check"></i> Import</button>
+  </div>
+
+  <div class="sui-preview">
+    {{#if hasPreview}}
+      {{{previewHtml}}}
+    {{else}}
+      <p class="sui-hint">Choose a type, paste your text, and click <strong>Parse / Preview</strong> to check the result before importing.</p>
+    {{/if}}
+  </div>
+</form>

@@ -1,0 +1,113 @@
+.salvage-union-importer .sui-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  height: 100%;
+  padding: 6px;
+}
+
+.salvage-union-importer .sui-label {
+  font-weight: bold;
+  font-size: 0.95em;
+}
+
+.salvage-union-importer .sui-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.salvage-union-importer .sui-type {
+  flex: 1;
+}
+
+.salvage-union-importer .sui-text {
+  width: 100%;
+  min-height: 180px;
+  resize: vertical;
+  font-family: var(--font-mono, monospace);
+  font-size: 0.85em;
+  white-space: pre;
+}
+
+.salvage-union-importer .sui-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.salvage-union-importer .sui-buttons button {
+  flex: 1;
+}
+
+.salvage-union-importer .sui-preview {
+  flex: 1;
+  overflow-y: auto;
+  border: 1px solid var(--color-border-light-tertiary, #999);
+  border-radius: 4px;
+  padding: 8px;
+  background: rgba(0, 0, 0, 0.03);
+}
+
+.salvage-union-importer .sui-preview h2 {
+  margin-top: 0;
+  border: none;
+  font-size: 1.1em;
+}
+
+.salvage-union-importer .sui-tag {
+  font-size: 0.65em;
+  padding: 2px 6px;
+  border-radius: 3px;
+  background: #4b4b6a;
+  color: #fff;
+  vertical-align: middle;
+}
+
+.salvage-union-importer .sui-preview ul {
+  margin: 4px 0;
+  padding-left: 18px;
+}
+
+.salvage-union-importer .sui-preview code {
+  background: rgba(0, 0, 0, 0.08);
+  padding: 0 3px;
+  border-radius: 3px;
+}
+
+.salvage-union-importer .sui-section {
+  margin: 4px 0;
+}
+
+.salvage-union-importer .sui-ok {
+  color: #2e7d32;
+}
+
+.salvage-union-importer .sui-fuzzy {
+  color: #b26a00;
+}
+
+.salvage-union-importer .sui-miss {
+  color: #c62828;
+}
+
+.salvage-union-importer .sui-custom {
+  color: #1565c0;
+}
+
+.salvage-union-importer .sui-warnings {
+  margin-top: 8px;
+  border-top: 1px dashed var(--color-border-light-tertiary, #999);
+  padding-top: 6px;
+  color: #b26a00;
+}
+
+.salvage-union-importer .sui-hint {
+  color: var(--color-text-dark-secondary, #555);
+  font-style: italic;
+}
+
+/* Sidebar launch button */
+.sui-launch {
+  flex: 0 0 auto;
+  margin-top: 4px;
+}
